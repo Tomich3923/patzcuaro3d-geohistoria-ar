@@ -1,0 +1,25 @@
+{
+  "imagePath": "image-targets/Patzimaget_luminance.jpeg",
+  "resources": {
+    "originalImage": "Patzimaget_original.jpeg",
+    "croppedImage": "Patzimaget_cropped.jpeg",
+    "thumbnailImage": "Patzimaget_thumbnail.jpeg",
+    "geometryImage": "Patzimaget_geometry.jpeg",
+    "luminanceImage": "Patzimaget_luminance.jpeg"
+  },
+  "name": "Patzimaget",
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 250,
+    "width": 1500,
+    "height": 2000,
+    "isRotated": false,
+    "originalWidth": 2000,
+    "originalHeight": 2000
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1772335258615,
+  "updated": 1772335258615
+}
