@@ -1,0 +1,24 @@
+{
+  "imagePath": "image-targets/Lonadef8thwall_luminance.png",
+  "resources": {
+    "originalImage": "Lonadef8thwall_original.png",
+    "croppedImage": "Lonadef8thwall_cropped.png",
+    "thumbnailImage": "Lonadef8thwall_thumbnail.png",
+    "luminanceImage": "Lonadef8thwall_luminance.png"
+  },
+  "name": "Lonadef8thwall",
+  "type": "PLANAR",
+  "properties": {
+    "top": 110,
+    "left": 0,
+    "width": 1333,
+    "height": 1777,
+    "isRotated": true,
+    "originalWidth": 1333,
+    "originalHeight": 2000
+  },
+  "loadAutomatically": true,
+  "created": 1760610360420,
+  "updated": 1796110544344,
+  "metadata": null
+}
