@@ -1,0 +1,25 @@
+{
+  "imagePath": "image-targets/Separador_Patzgh_luminance.png",
+  "resources": {
+    "originalImage": "Separador_Patzgh_original.png",
+    "croppedImage": "Separador_Patzgh_cropped.png",
+    "thumbnailImage": "Separador_Patzgh_thumbnail.png",
+    "geometryImage": "Separador_Patzgh_geometry.png",
+    "luminanceImage": "Separador_Patzgh_luminance.png"
+  },
+  "name": "Separador_Patzgh",
+  "type": "PLANAR",
+  "properties": {
+    "top": 620,
+    "left": 0,
+    "width": 499,
+    "height": 665,
+    "isRotated": false,
+    "originalWidth": 499,
+    "originalHeight": 2000
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1751191112328,
+  "updated": 1751191131607
+}
